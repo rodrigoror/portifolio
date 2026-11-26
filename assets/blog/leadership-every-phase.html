@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Team, Three Companies: Leading Through Growth, Uncertainty and Layoffs - Rodrigo Ramos</title>
+    <meta name="description"
+        content="Eight years at the same fintech felt like three different companies: hypergrowth, pivots and migrations, and a restructuring with layoffs. How I adapted my leadership to each phase, and three books that helped.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/blog.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="wrap">
+            <a class="brand" href="../../index.html">Rodrigo Ramos</a>
+            <ul>
+                <li class="hide-sm"><a href="../../index.html#work">Case studies</a></li>
+                <li><a href="../../index.html#blog">Writing</a></li>
+                <li class="hide-sm"><a href="../resume/rodrigo_ramos_complete_resume.html">Resume</a></li>
+                <li><a class="cta-sm" href="../../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="post-hero">
+        <div class="inner">
+            <a class="back" href="../../index.html#blog">← Back to Blog</a>
+            <p class="eyebrow">Leadership</p>
+            <h1>One Team, Three Companies:<br>Leading Through Growth, Uncertainty and Layoffs</h1>
+            <div class="author"><img src="../imgs/portrait.jpg" alt="">
+                <span><strong>Rodrigo Ramos</strong> · November 2026</span></div>
+        </div>
+    </header>
+
+    <main class="article">
+
+        <!-- Section 1 -->
+        <section id="intro">
+            <h2>1. Same Company, Different Companies</h2>
+
+            <p>I joined alt.bank at the end of 2018 as the third developer in a company of five. Since then I've
+                been a developer, a tech lead and an engineering manager, and today I lead 16 people in four squads.
+                On paper it's one company. In practice I've worked in at least three: a startup growing as fast as it
+                could, a company in the middle of pivots and migrations, and a company restructuring to focus on a
+                new product.</p>
+
+            <p>Each phase asked for a different kind of leader. What worked in one would have been a mistake in the
+                next. Pushing for speed during a layoff is cruel. Asking for patience during hypergrowth wastes the
+                moment. This post is about how I learned to read the phase the company was in and adapt how I lead to
+                it.</p>
+
+            <div class="highlight-box">
+                <strong>The core idea:</strong> there's no single leadership style that works in every phase. The
+                values stay the same: honesty, care for people, delivery. What changes is <strong>what the team needs
+                    from you this quarter</strong>.
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="growth">
+            <h2>2. Rapid Growth: Work Fast, Learn Fast, Hire Fast</h2>
+
+            <p>The early years were all acceleration. We hired fast, delivered fast and invested in good tools,
+                because a small team with good tools goes further than a big team fighting its setup. We delivered the
+                banking app MVP in three months. During the pandemic, working remotely, the team kept shipping and
+                delivered some of our best work. Later we moved our own credit card from FIS to Pismo, and after that
+                it really felt like the sky was the limit.</p>
+
+            <p>In that phase, the leader's job is to <strong>keep speed from turning into chaos</strong>. New people
+                arrive every month, and none of them were there when the early decisions were made. What I learned
+                to do:</p>
+            <ul>
+                <li><strong>Write the standards down early.</strong> Architecture standards, test coverage rules and
+                    code-review practices are how a growing team keeps one way of working without the founders
+                    reviewing every pull request. We added SonarQube to the pipeline and reached 80% coverage on
+                    front and back end while the team was still small.</li>
+                <li><strong>Decide with data, not volume.</strong> We instrumented every screen, flow and error state
+                    from the first commit. In a fast-growing team, the loudest opinion often wins; real usage data
+                    gives everyone, new or old, the same argument.</li>
+                <li><strong>Look at delivery every week.</strong> Weekly delivery reviews on telemetry and velocity
+                    data showed where the bottlenecks were before they turned into missed dates.</li>
+                <li><strong>Grow people as fast as you grow headcount.</strong> Individual growth plans and mentoring
+                    for future tech leads. When the team doubles, the people who were developers yesterday are leading
+                    others tomorrow, and they need someone to show them how.</li>
+            </ul>
+
+            <div class="xyz-card">
+                <div class="label">What growth asks of a leader</div>
+                <p>Energy and structure at the same time. Say yes to speed, but build the rails it runs on: standards,
+                    data and people who can lead. Growth hides problems; the rails are what catch them.</p>
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="uncertainty">
+            <h2>3. Uncertainty: Keep the Team Delivering</h2>
+
+            <p>Uncertainty wasn't one event for us; it was a reality we lived with. First the pivot from a
+                Banking-as-a-Service model on Dock to our own credit card on FIS. Then the migration of that card from
+                FIS to Pismo. Later another restructuring: a new brand, new ways of working, and a new way of being
+                close to our clients. Every one of those moves changed what the team was building and, for a while,
+                what tomorrow would look like.</p>
+
+            <p>In uncertain times, people don't stop working because the work is hard. They stop because they don't
+                know whether it still matters. The leader's job changes from accelerating to <strong>giving the
+                    team solid ground</strong>:</p>
+            <ul>
+                <li><strong>Make the next step clear, even when the destination isn't.</strong> You rarely know the
+                    whole plan during a pivot. You can still say what we're delivering this week and why it matters
+                    whatever happens next.</li>
+                <li><strong>Design for doubt.</strong> In the Pismo migration we moved 100,000 credit-card customers
+                    with zero downtime and zero refused transactions. The migration app ran in shadow mode, reconciled
+                    every field, and had a rollback at every stage. That's architecture, but it's also leadership: a
+                    team that knows it can go back is a team that isn't afraid to go forward.</li>
+                <li><strong>Protect quality when pressure goes up.</strong> Uncertainty creates the temptation to cut
+                    corners to show results. Quality gates in the pipeline, test-driven development and AI review
+                    first are what let us cut unplanned war rooms by 80% instead of adding more.</li>
+                <li><strong>Tell the truth about what you know and what you don't.</strong> A team can handle "I don't
+                    know yet". What breaks trust is finding out later that you knew.</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>The uncertainty trap:</strong> waiting for certainty before you lead. It doesn't come. If the
+                team only hears from you once everything is decided, it fills the silence with rumours.
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section id="layoffs">
+            <h2>4. Layoffs: Be Human First</h2>
+
+            <p>In June 2025 the company went through a restructuring to focus on a new product, a payroll-linked
+                credit card. Part of that restructuring was a layoff. I won't pretend there's a technique that makes
+                it easy. Talking to people in those days was some of the most stressful work I've done as a
+                manager, and it should be. If it doesn't hurt, something is wrong.</p>
+
+            <p>A layoff is the phase where leadership is least about the work and most about the people. What I
+                hold on to:</p>
+            <ul>
+                <li><strong>The person leaving comes first.</strong> Not the plan, not the slide, not the next
+                    sprint. That conversation deserves your full attention, privately, and in plain words.</li>
+                <li><strong>Respect is in the details.</strong> Be clear about what happens next, answer the
+                    questions you can, and don't hide behind a script. People remember how they were treated on
+                    their last day much longer than anything else about the job.</li>
+                <li><strong>It's not about performance, so don't make it sound like it is.</strong> A restructuring is
+                    a business decision. Good people leave in a restructuring, and they need to hear that.</li>
+                <li><strong>Help them land.</strong> A recommendation, an introduction, a word with a recruiter. The
+                    relationship doesn't end with the contract.</li>
+                <li><strong>Then take care of the people who stay.</strong> They lost colleagues and friends, and they
+                    are asking themselves whether they're next. Explain why the company changed, what the new focus
+                    is, and what their role in it is. Give them time before you ask for speed again.</li>
+            </ul>
+
+            <div class="xyz-card">
+                <div class="label">What a layoff asks of a leader</div>
+                <p>Presence, honesty and care. Delivery matters again soon, but the team will only deliver for a
+                    leader it saw behaving like a human being when it mattered most.</p>
+            </div>
+        </section>
+
+        <!-- Section 5 -->
+        <section id="adapt">
+            <h2>5. Read the Phase, Adapt the Leadership</h2>
+
+            <table>
+                <tr>
+                    <th></th>
+                    <th>Rapid growth</th>
+                    <th>Uncertainty</th>
+                    <th>Layoffs</th>
+                </tr>
+                <tr>
+                    <td><strong>What the team feels</strong></td>
+                    <td>Excitement, overload</td>
+                    <td>Doubt, fatigue</td>
+                    <td>Loss, fear</td>
+                </tr>
+                <tr>
+                    <td><strong>What it needs from you</strong></td>
+                    <td>Structure and people who can lead</td>
+                    <td>A clear next step and solid ground</td>
+                    <td>Presence, honesty and care</td>
+                </tr>
+                <tr>
+                    <td><strong>Your main tool</strong></td>
+                    <td>Standards, data, growth plans</td>
+                    <td>Short goals, safe rollbacks, quality gates</td>
+                    <td>Conversations, one person at a time</td>
+                </tr>
+                <tr>
+                    <td><strong>The mistake to avoid</strong></td>
+                    <td>Speed without rails</td>
+                    <td>Silence until everything is decided</td>
+                    <td>Rushing back to business as usual</td>
+                </tr>
+            </table>
+
+            <p>Most companies go through all three phases, often more than once, and sometimes two at the same time.
+                The leader who only knows how to accelerate struggles in a restructuring. The leader who only knows how
+                to protect the team holds it back in growth. The skill is to notice when the phase has changed, often
+                before it's announced, and change with it.</p>
+
+            <div class="highlight-box">
+                <strong>The takeaway:</strong> keep the values, change the behaviour. <strong>Growth needs rails,
+                    uncertainty needs ground, and a layoff needs a human being.</strong>
+            </div>
+        </section>
+
+        <!-- Section 6 -->
+        <section id="books">
+            <h2>6. Books That Helped Me</h2>
+
+            <p>Three books shaped how I think about leading engineers through these phases:</p>
+            <ul>
+                <li><strong><em>The Manager's Path</em>, Camille Fournier.</strong> The map from engineer to tech lead
+                    to manager of managers. It's the book I'd hand anyone growing with a company the way I did, and the
+                    one that helps you coach the tech leads a fast-growing team needs.</li>
+                <li><strong><em>An Elegant Puzzle</em>, Will Larson.</strong> Systems thinking for engineering
+                    organizations: team sizing, how to handle growth, and how to run an organization through change.
+                    Most useful in the growth and uncertainty phases.</li>
+                <li><strong><em>Radical Candor</em>, Kim Scott.</strong> Caring personally while challenging directly.
+                    It's the frame I lean on for the hard conversations, and there's no harder conversation than a
+                    layoff.</li>
+            </ul>
+
+            <p><em>Read the phase your company is in. Give the team what it needs now, not what worked last year. And
+                    in the hardest moments, lead as a person first and a manager second.</em></p>
+        </section>
+    </main>
+
+    <aside class="author-card">
+        <div class="box">
+            <img src="../imgs/portrait.jpg" alt="Rodrigo Ramos">
+            <div>
+                <h3>Rodrigo Ramos</h3>
+                <p>Solutions Architect and Engineering Manager. I help engineering teams ship faster with AI, and prove
+                    it pays off. Based in Spain.</p>
+                <a class="btn btn-primary" href="../../index.html#contact">Let's talk</a>
+                <a class="btn btn-outline" href="https://www.linkedin.com/in/rodrigo-oliveira-ramos" target="_blank"
+                    rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </aside>
+
+    <p class="more-posts"><a href="../../index.html#blog">← All posts</a></p>
+
+    <footer class="site">
+        <div class="wrap">
+            <span>© <script>document.write(new Date().getFullYear())</script> Rodrigo Ramos</span>
+            <span>
+                <a href="https://github.com/rodrigoror" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/rodrigo-oliveira-ramos" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:rodrigoror@gmail.com">Email</a>
+            </span>
+        </div>
+    </footer>
+</body>
+
+</html>
